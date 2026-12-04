@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Tide — spell words, hold back the flood</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="left">
+    <div id="floodline"><span>FLOOD LINE — if tiles cross it, the tide wins</span></div>
+    <div id="well" aria-label="Letter well: click tiles or type letters to spell words"></div>
+    <div id="risebar"><div id="risefill"></div><span id="risetext">Next wave in 9.0s</span></div>
+  </div>
+  <div id="right">
+    <h1>WORD TIDE</h1>
+    <p class="tag">Spell words. Hold back the flood.</p>
+    <div id="hud">
+      <div class="stat"><label>SCORE</label><b id="score">0</b></div>
+      <div class="stat"><label>BEST</label><b id="best">0</b></div>
+      <div class="stat"><label>LEVEL</label><b id="level">1</b></div>
+      <div class="stat"><label>WORDS</label><b id="words">0</b></div>
+    </div>
+    <div id="combo">COMBO —</div>
+    <div id="wordbar">—</div>
+    <div id="wordhint">Click tiles or type letters to spell a word</div>
+    <div id="feedback"></div>
+    <div id="controls">
+      <button id="btn-submit" class="primary">SUBMIT &#9166;</button>
+      <button id="btn-clear">CLEAR</button>
+      <button id="btn-pause">PAUSE</button>
+      <button id="btn-sound">SOUND ON</button>
+    </div>
+    <div id="howto">
+      <h2>HOW TO PLAY</h2>
+      <ol>
+        <li>Tiles bubble up from the bottom. A new row rises every few seconds.</li>
+        <li>Click tiles — or type letters — to spell a word. Each letter must touch the last one.</li>
+        <li>Press Enter or SUBMIT to bank the word. Longer words score more and build your combo.</li>
+        <li>Golden tiles are worth double. Clearing words pushes the flood back down.</li>
+        <li>If tiles cross the red flood line, the tide wins.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<div id="overlay">
+  <div class="panel" id="panel-title">
+    <h1>WORD TIDE</h1>
+    <p class="tag big">Spell words. Hold back the flood.</p>
+    <p class="intro">A rising tide of letters is filling the well. The only thing that pushes it
+    back down is a good word — spell fast, spell long, and don't let the water reach the red line.</p>
+    <div class="rules">
+      <p><b>1 ·</b> A new row of tiles rises every few seconds.</p>
+      <p><b>2 ·</b> Click tiles or type letters to spell a word — each letter must touch the last.</p>
+      <p><b>3 ·</b> Enter or SUBMIT banks the word. Longer words score more, build combos, and clear more water.</p>
+      <p><b>4 ·</b> Golden tiles are worth double. If tiles cross the flood line, the tide wins.</p>
+    </div>
+    <p class="keys">Mouse / touch: click tiles · Keyboard: type letters, Enter to submit, Backspace to undo, Esc to clear or pause</p>
+    <button id="btn-start" class="primary big">START PLAYING</button>
+    <p class="best-line">Best score: <b id="title-best">0</b> &nbsp;·&nbsp; Space also starts</p>
+  </div>
+  <div class="panel hidden" id="panel-pause">
+    <h1>PAUSED</h1>
+    <p class="intro">The tide is waiting. Take a breath.</p>
+    <button id="btn-resume" class="primary big">RESUME</button>
+    <p class="best-line">Esc or click to resume</p>
+  </div>
+  <div class="panel hidden" id="panel-over">
+    <h1>THE TIDE WINS</h1>
+    <p class="intro">The water reached the flood line — but what a run of words.</p>
+    <div class="stats">
+      <p>SCORE <b id="final-score">0</b></p>
+      <p>WORDS SPELLED <b id="final-words">0</b></p>
+      <p>BEST WORD <b id="final-best-word">—</b></p>
+      <p>BEST SCORE <b id="final-best">0</b></p>
+    </div>
+    <button id="btn-again" class="primary big">PLAY AGAIN</button>
+    <p class="best-line">R or click to play again</p>
+  </div>
+</div>
+
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

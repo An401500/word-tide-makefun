@@ -19,7 +19,7 @@ export const COMBO_MAX = 5;
 /** Word-length score multiplier, indexed by length (3, 4, 5, 6, 7+). */
 export const LENGTH_BONUS = [1, 1.5, 2, 2.5, 3];
 /** Chance a fresh tile is golden (its letter is worth double). */
-export const GOLDEN_CHANCE = 0.08;
+export const GOLDEN_CHANCE = 0.10;
 /** The well flashes its flood line when any column is this tall. */
 export const DANGER_HEIGHT = ROWS - 1;
 

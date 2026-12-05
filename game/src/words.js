@@ -62,6 +62,56 @@ export const WORDS = [
 'zero','zone','zoo',
 ];
 
+// Supplement: sea-and-storm words (the tide's own vocabulary — players reach for
+// them because the game is about water) plus common longer words the first pass
+// missed. Duplicates are harmless: WORD_SET dedupes.
+WORDS.push(
+'abyss','atoll','ballast','barge','beacon','breaker','brine','buoyant','capsize','channel',
+'compass','cyclone','deluge','driftwood','drizzle','estuary','fjord','flotsam','gale','glacier',
+'harbor','harbour','iceberg','inlet','jetsam','lagoon','levee','marina','mariner','monsoon',
+'mooring','oceanic','pelagic','rapids','reef','regatta','riptide','sailor','salvage','seabed',
+'seagull','seasick','seawall','shoal','squall','stormy','strand','surge','swell','tempest',
+'tidal','tsunami','voyage','almost','anyway','appeal','appoint','artist','banner','burden',
+'campus','carrot','casual','catcher','cellar','cement','census','cherry','chorus','cinema',
+'closet','colony','column','confess','consent','convert','costume','cottage','council','counter',
+'country','cradle','cricket','dealer','devote','donate','drawer','driven','dungeon','earnest',
+'embark','empire','encore','endure','enforce','enhance','enormous','ensure','episode','equip',
+'ethics','exceed','excess','execute','exempt','exhaust','exhibit','explore','expose','fabric',
+'faculty','failure','faint','falcon','famine','fantasy','farmer','fatal','fatigue','favorite',
+'federal','feeble','filter','finale','fitness','fleece','formal','forum','fossil','foster',
+'fought','fragile','freedom','fright','frontier','frozen','function','funeral','fungus','funnel',
+'furnace','furrow','gadget','gallery','garlic','garment','genre','genuine','gesture','gifted',
+'ginger','glance','glare','glide','glimpse','gravity','greeting','grind','groove','hammer',
+'hamster','handful','hardly','hassle','hazard','hearing','heaven','helmet','herald','herb',
+'heritage','heroic','hidden','highway','hinder','hockey','hostel','hostile','household','hover',
+'humble','hunger','hunter','hurdle','hybrid','idle','illness','imitate','immense','immune',
+'impulse','infect','ingest','inherit','inject','injure','inland','inmate','innocent','inquiry',
+'instant','intact','intake','interact','interim','interval','intimate','isolate','itself','jaguar',
+'jealous','jersey','jigsaw','jingle','jogging','joyful','juggle','jumble','junk','juvenile',
+'kangaroo','karaoke','keen','kernel','kettle','keyboard','kickoff','kidney','kindle','kingdom',
+'kiosk','kitten','knapsack','kneel','knight','knowledge','known','koala','ladybug','lament',
+'landing','lantern','laptop','laser','lasting','lately','latitude','laurel','lavish','lawsuit',
+'layout','leaflet','leaning','learned','learner','lease','legacy','legend','leisure','lender',
+'leopard','lettuce','liability','liberty','lifelong','lifestyle','lifetime','lighten','lighter','lightning',
+'likeness','limousine','lineage','linen','liner','linger','lining','linked','literacy','litter',
+'lively','liver','lizard','lobby','lobster','locate','locker','lodge','logic','logo',
+'longing','longitude','lookout','loom','loop','lorry','loser','lotion','lottery','loudly',
+'lounge','lovely','lover','lowly','loyalty','lucid','lullaby','lumber','lunar','luxury',
+'lyrics','madness','magnet','magnetic','magnitude','maid','mailbox','mainland','maintain','majority',
+'makeup','mammal','manager','mandate','mango','manifest','mansion','manual','marathon','marble',
+'margin','marine','marked','marriage','married','marrow','marshal','marvel','mascot','masked',
+'material','matrix','mature','maximum','meadow','meaning','meanwhile','mechanic','melody','melon',
+'membrane','memorial','mentor','mercy','merge','mermaid','merry','messenger','metaphor','meteor',
+'microwave','midnight','mileage','military','million','mimic','mince','mindful','mineral','miniature',
+'minimum','minor','minority','miracle','miserable','misery','mislead','missile','missing','mission',
+'mistletoe','mistress','mistrust','misuse','mitten','mixture','moderate','modest','modesty','modify',
+'module','moist','moisture','molasses','mold','molecule','monarch','monastery','monetary','monopoly',
+'monster','monthly','monument','moonlight','moonlit','morale','moreover','mortgage','mosquito','motel',
+'motivate','mountain','movement','mower','muddy','muffin','mug','mulch','mule','multiply',
+'mumble','mumps','munch','municipal','murmur','mushroom','musical','musician','mustard','musty',
+'mutant','mute','mutiny','mutter','muzzle','myriad','myself','mystery','myth','mythology',
+);
+
 export const WORD_SET = new Set(WORDS);
 
 /** Every proper prefix of every word, for pruning path searches. */

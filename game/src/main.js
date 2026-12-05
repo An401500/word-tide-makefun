@@ -1,3 +1,13 @@
+// WORD TIDE — an original word game with a rising antagonist.
+//
+// Most word games race a clock or a move count. This one races water: rows of
+// letter tiles keep bubbling up into a well, and the only thing that pushes the
+// flood back down is a spelled word — its tiles clear, everything above them
+// falls, and the player buys a few seconds of air. Combos (up to x5) reward
+// fast back-to-back words; golden tiles pay double and are worth hunting while
+// the water is high. There are no falling blocks and no match-3 swaps: the
+// board only ever fills, and your vocabulary is the only pump.
+//
 // Boot and the one loop: input is read every frame, the board advances in fixed
 // 1/60 s steps (several in a slow frame, none in a fast one), and the renderer
 // paints what is there. The game moves between four screens: title, play, paused
@@ -51,6 +61,7 @@ let best = readBest();
 
 function runShot(name) {
   const scene = stageShot(name, board);
+  if (scene.feedback) renderer.setFeedback(scene.feedback.text, scene.feedback.kind);
   let painted = 0;
   function paint() {
     renderer.draw(board.state, scene.screen, scene.best);

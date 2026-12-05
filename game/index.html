@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Word Tide — spell words, hold back the flood</title>
+<title>Word Tide — the flood is made of letters. Words are the only way down.</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="./style.css">
 </head>
@@ -16,6 +16,7 @@
   </div>
   <div id="right">
     <h1>WORD TIDE</h1>
+    <svg class="wave" viewBox="0 0 220 12" aria-hidden="true"><path d="M0 6 Q 13.75 0, 27.5 6 T 55 6 T 82.5 6 T 110 6 T 137.5 6 T 165 6 T 192.5 6 T 220 6" fill="none" stroke="#37b6d6" stroke-width="2.5" stroke-linecap="round"/></svg>
     <p class="tag">Spell words. Hold back the flood.</p>
     <div id="hud">
       <div class="stat"><label>SCORE</label><b id="score">0</b></div>
@@ -36,10 +37,10 @@
     <div id="howto">
       <h2>HOW TO PLAY</h2>
       <ol>
-        <li>Tiles bubble up from the bottom. A new row rises every few seconds.</li>
-        <li>Click tiles — or type letters — to spell a word. Each letter must touch the last one.</li>
-        <li>Press Enter or SUBMIT to bank the word. Longer words score more and build your combo.</li>
-        <li>Golden tiles are worth double. Clearing words pushes the flood back down.</li>
+        <li>Letter tiles bubble up from the bottom — a new row rises every few seconds, and the well never stops filling.</li>
+        <li>Click tiles — or just type — to trace a word through touching tiles.</li>
+        <li>Enter banks the word. Longer words score more, build your combo up to ×5, and push the flood back down.</li>
+        <li>Golden tiles pay double. Hunt them for the big banks.</li>
         <li>If tiles cross the red flood line, the tide wins.</li>
       </ol>
     </div>
@@ -49,14 +50,15 @@
 <div id="overlay">
   <div class="panel" id="panel-title">
     <h1>WORD TIDE</h1>
+    <svg class="wave" viewBox="0 0 220 12" aria-hidden="true"><path d="M0 6 Q 13.75 0, 27.5 6 T 55 6 T 82.5 6 T 110 6 T 137.5 6 T 165 6 T 192.5 6 T 220 6" fill="none" stroke="#37b6d6" stroke-width="2.5" stroke-linecap="round"/></svg>
     <p class="tag big">Spell words. Hold back the flood.</p>
-    <p class="intro">A rising tide of letters is filling the well. The only thing that pushes it
-    back down is a good word — spell fast, spell long, and don't let the water reach the red line.</p>
+    <p class="hook">No falling blocks. No match-3 swaps. The flood is made of letters — and your vocabulary is the only pump.</p>
+    <p class="intro">Rows of letter tiles keep rising in the well, and every word you spell clears its
+    tiles and shoves the water back down. The tide always wins eventually. The game is how long you hold it off.</p>
     <div class="rules">
-      <p><b>1 ·</b> A new row of tiles rises every few seconds.</p>
-      <p><b>2 ·</b> Click tiles or type letters to spell a word — each letter must touch the last.</p>
-      <p><b>3 ·</b> Enter or SUBMIT banks the word. Longer words score more, build combos, and clear more water.</p>
-      <p><b>4 ·</b> Golden tiles are worth double. If tiles cross the flood line, the tide wins.</p>
+      <p><b>1 ·</b> Trace a word through touching tiles — or just type it. Enter banks it.</p>
+      <p><b>2 ·</b> Long words bank big points and build your combo to ×5. Golden tiles pay double.</p>
+      <p><b>3 ·</b> Clear words to push the flood down. Let tiles cross the red line, and the tide takes the well.</p>
     </div>
     <p class="keys">Mouse / touch: click tiles · Keyboard: type letters, Enter to submit, Backspace to undo, Esc to clear or pause</p>
     <button id="btn-start" class="primary big">START PLAYING</button>
@@ -70,7 +72,7 @@
   </div>
   <div class="panel hidden" id="panel-over">
     <h1>THE TIDE WINS</h1>
-    <p class="intro">The water reached the flood line — but what a run of words.</p>
+    <p class="intro">The water reached the flood line. It always does — the only question is how long you held it off, and what a run of words that was.</p>
     <div class="stats">
       <p>SCORE <b id="final-score">0</b></p>
       <p>WORDS SPELLED <b id="final-words">0</b></p>
